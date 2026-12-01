@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, windows-latest]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Setup Rust
+        run: rustup toolchain install 1.97.1 --profile minimal
+
+      - name: Build
+        run: cargo +1.97.1 build --workspace --locked
+
+      - name: Test
+        run: cargo +1.97.1 test --workspace --locked
