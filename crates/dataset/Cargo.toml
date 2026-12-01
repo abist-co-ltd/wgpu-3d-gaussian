@@ -1,0 +1,16 @@
+[package]
+name = "dataset"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+glam.workspace = true
+image.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+splat.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

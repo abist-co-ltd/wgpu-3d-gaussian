@@ -1,0 +1,15 @@
+[package]
+name = "viewer"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+glam.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+
+engine.workspace = true
+backend.workspace = true
+splat.workspace = true

@@ -1,0 +1,22 @@
+[package]
+name = "train"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[[bin]]
+name = "train_colmap"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+glam.workspace = true
+image.workspace = true
+pollster.workspace = true
+rand.workspace = true
+wgpu.workspace = true
+
+backend.workspace = true
+dataset.workspace = true
+engine.workspace = true
+splat.workspace = true

@@ -1,0 +1,22 @@
+[package]
+name = "editor"
+version.workspace = true
+edition.workspace = true
+publish = false
+[dependencies]
+anyhow.workspace = true
+engine.workspace = true
+backend.workspace = true
+dataset.workspace = true
+splat.workspace = true
+glam.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+rand.workspace = true
+pollster.workspace = true
+egui = "=0.36.2"
+egui-winit = "=0.36.2"
+egui-wgpu = "=0.36.2"
+
+[dev-dependencies]
+naga = { version = "30.0", features = ["wgsl-in"] }
